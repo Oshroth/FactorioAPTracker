@@ -1,0 +1,22 @@
+{
+    "name": "Factorio Archipelago",
+    "game_name": "Factorio",
+    "package_version": "0.0.1",
+    "package_uid": "factorio_ap",
+    "author": "Oshroth",
+    "variants": {
+        "Map Tracker": {
+            "display_name": "Map Tracker",
+            "flags": [
+                "ap"
+            ]
+        },
+        "Items Only": {
+            "display_name": "Items Only",
+            "flags": [
+                "ap"
+            ]
+        }
+    },
+    "min_poptracker_version": "0.31.0"
+}

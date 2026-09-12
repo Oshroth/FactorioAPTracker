@@ -1,0 +1,2129 @@
+[
+	{
+		"name": "Advanced Circuit",
+		"type": "toggle",
+		"img": "images/items/advanced-circuit.png",
+		"codes": "technology, advanced-circuit"
+	},
+	{
+		"name": "Advanced Combinators",
+		"type": "toggle",
+		"img": "images/items/advanced-combinators.png",
+		"codes": "technology, advanced-combinators"
+	},
+	{
+		"name": "Advanced Material Processing",
+		"type": "toggle",
+		"img": "images/items/advanced-material-processing.png",
+		"codes": "technology, advanced-material-processing"
+	},
+	{
+		"name": "Advanced Material Processing 2",
+		"type": "toggle",
+		"img": "images/items/advanced-material-processing-2.png",
+		"codes": "technology, advanced-material-processing-2"
+	},
+	{
+		"name": "Advanced Oil Processing",
+		"type": "toggle",
+		"img": "images/items/advanced-oil-processing.png",
+		"codes": "technology, advanced-oil-processing"
+	},
+	{
+		"name": "Artillery",
+		"type": "toggle",
+		"img": "images/items/artillery.png",
+		"codes": "technology, artillery"
+	},
+	{
+		"name": "Atomic Bomb",
+		"type": "toggle",
+		"img": "images/items/atomic-bomb.png",
+		"codes": "technology, atomic-bomb"
+	},
+	{
+		"name": "Automated Rail Transportation",
+		"type": "toggle",
+		"img": "images/items/automated-rail-transportation.png",
+		"codes": "technology, automated-rail-transportation"
+	},
+	{
+		"name": "Automation",
+		"type": "toggle",
+		"img": "images/items/automation.png",
+		"codes": "technology, automation"
+	},
+	{
+		"name": "Automation 2",
+		"type": "toggle",
+		"img": "images/items/automation-2.png",
+		"codes": "technology, automation-2"
+	},
+	{
+		"name": "Automation 3",
+		"type": "toggle",
+		"img": "images/items/automation-3.png",
+		"codes": "technology, automation-3"
+	},
+	{
+		"name": "Automation Science Pack",
+		"type": "toggle",
+		"img": "images/items/automation-science-pack.png",
+		"codes": "technology, automation-science-pack"
+	},
+	{
+		"name": "Automobilism",
+		"type": "toggle",
+		"img": "images/items/automobilism.png",
+		"codes": "technology, automobilism"
+	},
+	{
+		"name": "Battery",
+		"type": "toggle",
+		"img": "images/items/battery.png",
+		"codes": "technology, battery"
+	},
+	{
+		"name": "Personal Battery",
+		"type": "toggle",
+		"img": "images/items/battery-equipment.png",
+		"codes": "technology, battery-equipment"
+	},
+	{
+		"name": "Personal Battery MK2",
+		"type": "toggle",
+		"img": "images/items/battery-mk2-equipment.png",
+		"codes": "technology, battery-mk2-equipment"
+	},
+	{
+		"name": "Belt Immunity Equipment",
+		"type": "toggle",
+		"img": "images/items/belt-immunity-equipment.png",
+		"codes": "technology, belt-immunity-equipment"
+	},
+	{
+		"name": "Braking Force 1",
+		"type": "toggle",
+		"img": "images/items/braking-force-1.png",
+		"codes": "technology, braking-force-1"
+	},
+	{
+		"name": "Braking Force 2",
+		"type": "toggle",
+		"img": "images/items/braking-force-2.png",
+		"codes": "technology, braking-force-2"
+	},
+	{
+		"name": "Braking Force 3",
+		"type": "toggle",
+		"img": "images/items/braking-force-3.png",
+		"codes": "technology, braking-force-3"
+	},
+	{
+		"name": "Braking Force 4",
+		"type": "toggle",
+		"img": "images/items/braking-force-4.png",
+		"codes": "technology, braking-force-4"
+	},
+	{
+		"name": "Braking Force 5",
+		"type": "toggle",
+		"img": "images/items/braking-force-5.png",
+		"codes": "technology, braking-force-5"
+	},
+	{
+		"name": "Braking Force 6",
+		"type": "toggle",
+		"img": "images/items/braking-force-6.png",
+		"codes": "technology, braking-force-6"
+	},
+	{
+		"name": "Braking Force 7",
+		"type": "toggle",
+		"img": "images/items/braking-force-7.png",
+		"codes": "technology, braking-force-7"
+	},
+	{
+		"name": "Bulk Inserter",
+		"type": "toggle",
+		"img": "images/items/bulk-inserter.png",
+		"codes": "technology, bulk-inserter"
+	},
+	{
+		"name": "Chemical Science Pack",
+		"type": "toggle",
+		"img": "images/items/chemical-science-pack.png",
+		"codes": "technology, chemical-science-pack"
+	},
+	{
+		"name": "Circuit Network",
+		"type": "toggle",
+		"img": "images/items/circuit-network.png",
+		"codes": "technology, circuit-network"
+	},
+	{
+		"name": "Cliff Explosives",
+		"type": "toggle",
+		"img": "images/items/cliff-explosives.png",
+		"codes": "technology, cliff-explosives"
+	},
+	{
+		"name": "Coal Liquefaction",
+		"type": "toggle",
+		"img": "images/items/coal-liquefaction.png",
+		"codes": "technology, coal-liquefaction"
+	},
+	{
+		"name": "Concrete",
+		"type": "toggle",
+		"img": "images/items/concrete.png",
+		"codes": "technology, concrete"
+	},
+	{
+		"name": "Construction Robotics",
+		"type": "toggle",
+		"img": "images/items/construction-robotics.png",
+		"codes": "technology, construction-robotics"
+	},
+	{
+		"name": "Defender",
+		"type": "toggle",
+		"img": "images/items/defender.png",
+		"codes": "technology, defender"
+	},
+	{
+		"name": "Destroyer",
+		"type": "toggle",
+		"img": "images/items/destroyer.png",
+		"codes": "technology, destroyer"
+	},
+	{
+		"name": "Discharge Defense",
+		"type": "toggle",
+		"img": "images/items/discharge-defense-equipment.png",
+		"codes": "technology, discharge-defense-equipment"
+	},
+	{
+		"name": "Distractor",
+		"type": "toggle",
+		"img": "images/items/distractor.png",
+		"codes": "technology, distractor"
+	},
+	{
+		"name": "Effect Transmission",
+		"type": "toggle",
+		"img": "images/items/effect-transmission.png",
+		"codes": "technology, effect-transmission"
+	},
+	{
+		"name": "Efficiency Module",
+		"type": "toggle",
+		"img": "images/items/efficiency-module.png",
+		"codes": "technology, efficiency-module"
+	},
+	{
+		"name": "Efficiency Module 2",
+		"type": "toggle",
+		"img": "images/items/efficiency-module-2.png",
+		"codes": "technology, efficiency-module-2"
+	},
+	{
+		"name": "Efficiency Module 3",
+		"type": "toggle",
+		"img": "images/items/efficiency-module-3.png",
+		"codes": "technology, efficiency-module-3"
+	},
+	{
+		"name": "Electric Energy Accumulators",
+		"type": "toggle",
+		"img": "images/items/electric-energy-accumulators.png",
+		"codes": "technology, electric-energy-accumulators"
+	},
+	{
+		"name": "Electric Energy Distribution 1",
+		"type": "toggle",
+		"img": "images/items/electric-energy-distribution-1.png",
+		"codes": "technology, electric-energy-distribution-1"
+	},
+	{
+		"name": "Electric Energy Distribution 2",
+		"type": "toggle",
+		"img": "images/items/electric-energy-distribution-2.png",
+		"codes": "technology, electric-energy-distribution-2"
+	},
+	{
+		"name": "Electric Engine",
+		"type": "toggle",
+		"img": "images/items/electric-engine.png",
+		"codes": "technology, electric-engine"
+	},
+	{
+		"name": "electric-mining-drill",
+		"type": "toggle",
+		"img": "images/items/electric-mining-drill.png",
+		"codes": "technology, electric-mining-drill"
+	},
+	{
+		"name": "electronics",
+		"type": "toggle",
+		"img": "images/items/electronics.png",
+		"codes": "technology, electronics"
+	},
+	{
+		"name": "Energy Shield Equipment",
+		"type": "toggle",
+		"img": "images/items/energy-shield-equipment.png",
+		"codes": "technology, energy-shield-equipment"
+	},
+	{
+		"name": "Energy Shield MK2 Equipment",
+		"type": "toggle",
+		"img": "images/items/energy-shield-mk2-equipment.png",
+		"codes": "technology, energy-shield-mk2-equipment"
+	},
+	{
+		"name": "Engine",
+		"type": "toggle",
+		"img": "images/items/engine.png",
+		"codes": "technology, engine"
+	},
+	{
+		"name": "Exoskeleton Equipment",
+		"type": "toggle",
+		"img": "images/items/exoskeleton-equipment.png",
+		"codes": "technology, exoskeleton-equipment"
+	},
+	{
+		"name": "Explosive Rocketry",
+		"type": "toggle",
+		"img": "images/items/explosive-rocketry.png",
+		"codes": "technology, explosive-rocketry"
+	},
+	{
+		"name": "Explosives",
+		"type": "toggle",
+		"img": "images/items/explosives.png",
+		"codes": "technology, explosives"
+	},
+	{
+		"name": "Fast Inserter",
+		"type": "toggle",
+		"img": "images/items/fast-inserter.png",
+		"codes": "technology, fast-inserter"
+	},
+	{
+		"name": "Portable Fission Reactor",
+		"type": "toggle",
+		"img": "images/items/fission-reactor-equipment.png",
+		"codes": "technology, fission-reactor-equipment"
+	},
+	{
+		"name": "Flamethrower",
+		"type": "toggle",
+		"img": "images/items/flamethrower.png",
+		"codes": "technology, flamethrower"
+	},
+	{
+		"name": "flammables",
+		"type": "toggle",
+		"img": "images/items/flammables.png",
+		"codes": "technology, flammables"
+	},
+	{
+		"name": "Fluid Handling",
+		"type": "toggle",
+		"img": "images/items/fluid-handling.png",
+		"codes": "technology, fluid-handling"
+	},
+	{
+		"name": "Fluid Wagon",
+		"type": "toggle",
+		"img": "images/items/fluid-wagon.png",
+		"codes": "technology, fluid-wagon"
+	},
+	{
+		"name": "Follower Robot Count 1",
+		"type": "toggle",
+		"img": "images/items/follower-robot-count-1.png",
+		"codes": "technology, follower-robot-count-1"
+	},
+	{
+		"name": "Follower Robot Count 2",
+		"type": "toggle",
+		"img": "images/items/follower-robot-count-2.png",
+		"codes": "technology, follower-robot-count-2"
+	},
+	{
+		"name": "Follower Robot Count 3",
+		"type": "toggle",
+		"img": "images/items/follower-robot-count-3.png",
+		"codes": "technology, follower-robot-count-3"
+	},
+	{
+		"name": "Follower Robot Count 4",
+		"type": "toggle",
+		"img": "images/items/follower-robot-count-4.png",
+		"codes": "technology, follower-robot-count-4"
+	},
+	{
+		"name": "Gate",
+		"type": "toggle",
+		"img": "images/items/gate.png",
+		"codes": "technology, gate"
+	},
+	{
+		"name": "Gun Turret",
+		"type": "toggle",
+		"img": "images/items/gun-turret.png",
+		"codes": "technology, gun-turret"
+	},
+	{
+		"name": "Heavy Armor",
+		"type": "toggle",
+		"img": "images/items/heavy-armor.png",
+		"codes": "technology, heavy-armor"
+	},
+	{
+		"name": "Inserter Capacity Bonus 1",
+		"type": "toggle",
+		"img": "images/items/inserter-capacity-bonus-1.png",
+		"codes": "technology, inserter-capacity-bonus-1"
+	},
+	{
+		"name": "Inserter Capacity Bonus 2",
+		"type": "toggle",
+		"img": "images/items/inserter-capacity-bonus-2.png",
+		"codes": "technology, inserter-capacity-bonus-2"
+	},
+	{
+		"name": "Inserter Capacity Bonus 3",
+		"type": "toggle",
+		"img": "images/items/inserter-capacity-bonus-3.png",
+		"codes": "technology, inserter-capacity-bonus-3"
+	},
+	{
+		"name": "Inserter Capacity Bonus 4",
+		"type": "toggle",
+		"img": "images/items/inserter-capacity-bonus-4.png",
+		"codes": "technology, inserter-capacity-bonus-4"
+	},
+	{
+		"name": "Inserter Capacity Bonus 5",
+		"type": "toggle",
+		"img": "images/items/inserter-capacity-bonus-5.png",
+		"codes": "technology, inserter-capacity-bonus-5"
+	},
+	{
+		"name": "Inserter Capacity Bonus 6",
+		"type": "toggle",
+		"img": "images/items/inserter-capacity-bonus-6.png",
+		"codes": "technology, inserter-capacity-bonus-6"
+	},
+	{
+		"name": "Inserter Capacity Bonus 7",
+		"type": "toggle",
+		"img": "images/items/inserter-capacity-bonus-7.png",
+		"codes": "technology, inserter-capacity-bonus-7"
+	},
+	{
+		"name": "Kovarex Enrichment Process",
+		"type": "toggle",
+		"img": "images/items/kovarex-enrichment-process.png",
+		"codes": "technology, kovarex-enrichment-process"
+	},
+	{
+		"name": "Lamp",
+		"type": "toggle",
+		"img": "images/items/lamp.png",
+		"codes": "technology, lamp"
+	},
+	{
+		"name": "Land Mines",
+		"type": "toggle",
+		"img": "images/items/land-mine.png",
+		"codes": "technology, land-mine"
+	},
+	{
+		"name": "Landfill",
+		"type": "toggle",
+		"img": "images/items/landfill.png",
+		"codes": "technology, landfill"
+	},
+	{
+		"name": "laser",
+		"type": "toggle",
+		"img": "images/items/laser.png",
+		"codes": "technology, laser"
+	},
+	{
+		"name": "Laser Shooting Speed 1",
+		"type": "toggle",
+		"img": "images/items/laser-shooting-speed-1.png",
+		"codes": "technology, laser-shooting-speed-1"
+	},
+	{
+		"name": "Laser Shooting Speed 2",
+		"type": "toggle",
+		"img": "images/items/laser-shooting-speed-2.png",
+		"codes": "technology, laser-shooting-speed-2"
+	},
+	{
+		"name": "Laser Shooting Speed 3",
+		"type": "toggle",
+		"img": "images/items/laser-shooting-speed-3.png",
+		"codes": "technology, laser-shooting-speed-3"
+	},
+	{
+		"name": "Laser Shooting Speed 4",
+		"type": "toggle",
+		"img": "images/items/laser-shooting-speed-4.png",
+		"codes": "technology, laser-shooting-speed-4"
+	},
+	{
+		"name": "Laser Shooting Speed 5",
+		"type": "toggle",
+		"img": "images/items/laser-shooting-speed-5.png",
+		"codes": "technology, laser-shooting-speed-5"
+	},
+	{
+		"name": "Laser Shooting Speed 6",
+		"type": "toggle",
+		"img": "images/items/laser-shooting-speed-6.png",
+		"codes": "technology, laser-shooting-speed-6"
+	},
+	{
+		"name": "Laser Shooting Speed 7",
+		"type": "toggle",
+		"img": "images/items/laser-shooting-speed-7.png",
+		"codes": "technology, laser-shooting-speed-7"
+	},
+	{
+		"name": "Laser Turret",
+		"type": "toggle",
+		"img": "images/items/laser-turret.png",
+		"codes": "technology, laser-turret"
+	},
+	{
+		"name": "Energy Weapons Damage 1",
+		"type": "toggle",
+		"img": "images/items/laser-weapons-damage-1.png",
+		"codes": "technology, laser-weapons-damage-1"
+	},
+	{
+		"name": "Energy Weapons Damage 2",
+		"type": "toggle",
+		"img": "images/items/laser-weapons-damage-2.png",
+		"codes": "technology, laser-weapons-damage-2"
+	},
+	{
+		"name": "Energy Weapons Damage 3",
+		"type": "toggle",
+		"img": "images/items/laser-weapons-damage-3.png",
+		"codes": "technology, laser-weapons-damage-3"
+	},
+	{
+		"name": "Energy Weapons Damage 4",
+		"type": "toggle",
+		"img": "images/items/laser-weapons-damage-4.png",
+		"codes": "technology, laser-weapons-damage-4"
+	},
+	{
+		"name": "Energy Weapons Damage 5",
+		"type": "toggle",
+		"img": "images/items/laser-weapons-damage-5.png",
+		"codes": "technology, laser-weapons-damage-5"
+	},
+	{
+		"name": "Energy Weapons Damage 6",
+		"type": "toggle",
+		"img": "images/items/laser-weapons-damage-6.png",
+		"codes": "technology, laser-weapons-damage-6"
+	},
+	{
+		"name": "Logistic Robotics",
+		"type": "toggle",
+		"img": "images/items/logistic-robotics.png",
+		"codes": "technology, logistic-robotics"
+	},
+	{
+		"name": "Logistic Science Pack",
+		"type": "toggle",
+		"img": "images/items/logistic-science-pack.png",
+		"codes": "technology, logistic-science-pack"
+	},
+	{
+		"name": "Logistic System",
+		"type": "toggle",
+		"img": "images/items/logistic-system.png",
+		"codes": "technology, logistic-system"
+	},
+	{
+		"name": "Logistics",
+		"type": "toggle",
+		"img": "images/items/logistics.png",
+		"codes": "technology, logistics"
+	},
+	{
+		"name": "Logistics 2",
+		"type": "toggle",
+		"img": "images/items/logistics-2.png",
+		"codes": "technology, logistics-2"
+	},
+	{
+		"name": "Logistics 3",
+		"type": "toggle",
+		"img": "images/items/logistics-3.png",
+		"codes": "technology, logistics-3"
+	},
+	{
+		"name": "Low Density Structure",
+		"type": "toggle",
+		"img": "images/items/low-density-structure.png",
+		"codes": "technology, low-density-structure"
+	},
+	{
+		"name": "Lubricant",
+		"type": "toggle",
+		"img": "images/items/lubricant.png",
+		"codes": "technology, lubricant"
+	},
+	{
+		"name": "Military",
+		"type": "toggle",
+		"img": "images/items/military.png",
+		"codes": "technology, military"
+	},
+	{
+		"name": "Military 2",
+		"type": "toggle",
+		"img": "images/items/military-2.png",
+		"codes": "technology, military-2"
+	},
+	{
+		"name": "Military 3",
+		"type": "toggle",
+		"img": "images/items/military-3.png",
+		"codes": "technology, military-3"
+	},
+	{
+		"name": "Military 4",
+		"type": "toggle",
+		"img": "images/items/military-4.png",
+		"codes": "technology, military-4"
+	},
+	{
+		"name": "Military Science Pack",
+		"type": "toggle",
+		"img": "images/items/military-science-pack.png",
+		"codes": "technology, military-science-pack"
+	},
+	{
+		"name": "Mining Productivity 1",
+		"type": "toggle",
+		"img": "images/items/mining-productivity-1.png",
+		"codes": "technology, mining-productivity-1"
+	},
+	{
+		"name": "Mining Productivity 2",
+		"type": "toggle",
+		"img": "images/items/mining-productivity-2.png",
+		"codes": "technology, mining-productivity-2"
+	},
+	{
+		"name": "Mining Productivity 3",
+		"type": "toggle",
+		"img": "images/items/mining-productivity-3.png",
+		"codes": "technology, mining-productivity-3"
+	},
+	{
+		"name": "Modular Armor",
+		"type": "toggle",
+		"img": "images/items/modular-armor.png",
+		"codes": "technology, modular-armor"
+	},
+	{
+		"name": "modules",
+		"type": "toggle",
+		"img": "images/items/modules.png",
+		"codes": "technology, modules"
+	},
+	{
+		"name": "Nightvision Equipment",
+		"type": "toggle",
+		"img": "images/items/night-vision-equipment.png",
+		"codes": "technology, night-vision-equipment"
+	},
+	{
+		"name": "Nuclear Fuel Reprocessing",
+		"type": "toggle",
+		"img": "images/items/nuclear-fuel-reprocessing.png",
+		"codes": "technology, nuclear-fuel-reprocessing"
+	},
+	{
+		"name": "Nuclear Power",
+		"type": "toggle",
+		"img": "images/items/nuclear-power.png",
+		"codes": "technology, nuclear-power"
+	},
+	{
+		"name": "Oil Gathering",
+		"type": "toggle",
+		"img": "images/items/oil-gathering.png",
+		"codes": "technology, oil-gathering"
+	},
+	{
+		"name": "Oil Processing",
+		"type": "toggle",
+		"img": "images/items/oil-processing.png",
+		"codes": "technology, oil-processing"
+	},
+	{
+		"name": "Personal Laser Defense",
+		"type": "toggle",
+		"img": "images/items/personal-laser-defense-equipment.png",
+		"codes": "technology, personal-laser-defense-equipment"
+	},
+	{
+		"name": "Personal Roboport",
+		"type": "toggle",
+		"img": "images/items/personal-roboport-equipment.png",
+		"codes": "technology, personal-roboport-equipment"
+	},
+	{
+		"name": "Personal Roboport MK2",
+		"type": "toggle",
+		"img": "images/items/personal-roboport-mk2-equipment.png",
+		"codes": "technology, personal-roboport-mk2-equipment"
+	},
+	{
+		"name": "Physical Projectile Damage 1",
+		"type": "toggle",
+		"img": "images/items/physical-projectile-damage-1.png",
+		"codes": "technology, physical-projectile-damage-1"
+	},
+	{
+		"name": "Physical Projectile Damage 2",
+		"type": "toggle",
+		"img": "images/items/physical-projectile-damage-2.png",
+		"codes": "technology, physical-projectile-damage-2"
+	},
+	{
+		"name": "Physical Projectile Damage 3",
+		"type": "toggle",
+		"img": "images/items/physical-projectile-damage-3.png",
+		"codes": "technology, physical-projectile-damage-3"
+	},
+	{
+		"name": "Physical Projectile Damage 4",
+		"type": "toggle",
+		"img": "images/items/physical-projectile-damage-4.png",
+		"codes": "technology, physical-projectile-damage-4"
+	},
+	{
+		"name": "Physical Projectile Damage 5",
+		"type": "toggle",
+		"img": "images/items/physical-projectile-damage-5.png",
+		"codes": "technology, physical-projectile-damage-5"
+	},
+	{
+		"name": "Physical Projectile Damage 6",
+		"type": "toggle",
+		"img": "images/items/physical-projectile-damage-6.png",
+		"codes": "technology, physical-projectile-damage-6"
+	},
+	{
+		"name": "Plastics",
+		"type": "toggle",
+		"img": "images/items/plastics.png",
+		"codes": "technology, plastics"
+	},
+	{
+		"name": "Power Armor",
+		"type": "toggle",
+		"img": "images/items/power-armor.png",
+		"codes": "technology, power-armor"
+	},
+	{
+		"name": "Power Armor MK2",
+		"type": "toggle",
+		"img": "images/items/power-armor-mk2.png",
+		"codes": "technology, power-armor-mk2"
+	},
+	{
+		"name": "Processing Unit",
+		"type": "toggle",
+		"img": "images/items/processing-unit.png",
+		"codes": "technology, processing-unit"
+	},
+	{
+		"name": "Production Science Pack",
+		"type": "toggle",
+		"img": "images/items/production-science-pack.png",
+		"codes": "technology, production-science-pack"
+	},
+	{
+		"name": "Productivity Module",
+		"type": "toggle",
+		"img": "images/items/productivity-module.png",
+		"codes": "technology, productivity-module"
+	},
+	{
+		"name": "Productivity Module 2",
+		"type": "toggle",
+		"img": "images/items/productivity-module-2.png",
+		"codes": "technology, productivity-module-2"
+	},
+	{
+		"name": "Productivity Module 3",
+		"type": "toggle",
+		"img": "images/items/productivity-module-3.png",
+		"codes": "technology, productivity-module-3"
+	},
+	{
+		"name": "progressive-advanced-material-processing",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-advanced-material-processing stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-advanced-material-processing.png",
+				"codes": "technology, progressive-advanced-material-processing, progressive-advanced-material-processing_stage1"
+			},
+			{
+				"name": "progressive-advanced-material-processing stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-advanced-material-processing.png",
+				"codes": "technology, progressive-advanced-material-processing_stage2"
+			},
+			{
+				"name": "progressive-advanced-material-processing stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-advanced-material-processing.png",
+				"codes": "technology, progressive-advanced-material-processing_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-armor",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-armor stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-armor.png",
+				"codes": "technology, progressive-armor, progressive-armor_stage1"
+			},
+			{
+				"name": "progressive-armor stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-armor.png",
+				"codes": "technology, progressive-armor_stage2"
+			},
+			{
+				"name": "progressive-armor stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-armor.png",
+				"codes": "technology, progressive-armor_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-automation",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-automation stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-automation.png",
+				"codes": "technology, progressive-automation, progressive-automation_stage1"
+			},
+			{
+				"name": "progressive-automation stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-automation.png",
+				"codes": "technology, progressive-automation_stage2"
+			},
+			{
+				"name": "progressive-automation stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-automation.png",
+				"codes": "technology, progressive-automation_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-braking-force",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-braking-force stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-braking-force.png",
+				"codes": "technology, progressive-braking-force, progressive-braking-force_stage1"
+			},
+			{
+				"name": "progressive-braking-force stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-braking-force.png",
+				"codes": "technology, progressive-braking-force_stage2"
+			},
+			{
+				"name": "progressive-braking-force stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-braking-force.png",
+				"codes": "technology, progressive-braking-force_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-efficiency-module",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-efficiency-module stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-efficiency-module.png",
+				"codes": "technology, progressive-efficiency-module, progressive-efficiency-module_stage1"
+			},
+			{
+				"name": "progressive-efficiency-module stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-efficiency-module.png",
+				"codes": "technology, progressive-efficiency-module_stage2"
+			},
+			{
+				"name": "progressive-efficiency-module stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-efficiency-module.png",
+				"codes": "technology, progressive-efficiency-module_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-electric-energy-distribution",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-electric-energy-distribution stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-electric-energy-distribution.png",
+				"codes": "technology, progressive-electric-energy-distribution, progressive-electric-energy-distribution_stage1"
+			},
+			{
+				"name": "progressive-electric-energy-distribution stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-electric-energy-distribution.png",
+				"codes": "technology, progressive-electric-energy-distribution_stage2"
+			},
+			{
+				"name": "progressive-electric-energy-distribution stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-electric-energy-distribution.png",
+				"codes": "technology, progressive-electric-energy-distribution_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-energy-shield",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-energy-shield stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-energy-shield.png",
+				"codes": "technology, progressive-energy-shield, progressive-energy-shield_stage1"
+			},
+			{
+				"name": "progressive-energy-shield stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-energy-shield.png",
+				"codes": "technology, progressive-energy-shield_stage2"
+			},
+			{
+				"name": "progressive-energy-shield stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-energy-shield.png",
+				"codes": "technology, progressive-energy-shield_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-engine",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-engine stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-engine.png",
+				"codes": "technology, progressive-engine, progressive-engine_stage1"
+			},
+			{
+				"name": "progressive-engine stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-engine.png",
+				"codes": "technology, progressive-engine_stage2"
+			},
+			{
+				"name": "progressive-engine stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-engine.png",
+				"codes": "technology, progressive-engine_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-flamethrower",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-flamethrower stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-flamethrower.png",
+				"codes": "technology, progressive-flamethrower, progressive-flamethrower_stage1"
+			},
+			{
+				"name": "progressive-flamethrower stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-flamethrower.png",
+				"codes": "technology, progressive-flamethrower_stage2"
+			},
+			{
+				"name": "progressive-flamethrower stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-flamethrower.png",
+				"codes": "technology, progressive-flamethrower_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-fluid-handling",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-fluid-handling stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-fluid-handling.png",
+				"codes": "technology, progressive-fluid-handling, progressive-fluid-handling_stage1"
+			},
+			{
+				"name": "progressive-fluid-handling stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-fluid-handling.png",
+				"codes": "technology, progressive-fluid-handling_stage2"
+			},
+			{
+				"name": "progressive-fluid-handling stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-fluid-handling.png",
+				"codes": "technology, progressive-fluid-handling_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-follower",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-follower stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-follower.png",
+				"codes": "technology, progressive-follower, progressive-follower_stage1"
+			},
+			{
+				"name": "progressive-follower stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-follower.png",
+				"codes": "technology, progressive-follower_stage2"
+			},
+			{
+				"name": "progressive-follower stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-follower.png",
+				"codes": "technology, progressive-follower_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-follower-robot-count",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-follower-robot-count stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-follower-robot-count.png",
+				"codes": "technology, progressive-follower-robot-count, progressive-follower-robot-count_stage1"
+			},
+			{
+				"name": "progressive-follower-robot-count stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-follower-robot-count.png",
+				"codes": "technology, progressive-follower-robot-count_stage2"
+			},
+			{
+				"name": "progressive-follower-robot-count stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-follower-robot-count.png",
+				"codes": "technology, progressive-follower-robot-count_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-inserter",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-inserter stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-inserter.png",
+				"codes": "technology, progressive-inserter, progressive-inserter_stage1"
+			},
+			{
+				"name": "progressive-inserter stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-inserter.png",
+				"codes": "technology, progressive-inserter_stage2"
+			},
+			{
+				"name": "progressive-inserter stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-inserter.png",
+				"codes": "technology, progressive-inserter_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-inserter-capacity-bonus",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-inserter-capacity-bonus stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-inserter-capacity-bonus.png",
+				"codes": "technology, progressive-inserter-capacity-bonus, progressive-inserter-capacity-bonus_stage1"
+			},
+			{
+				"name": "progressive-inserter-capacity-bonus stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-inserter-capacity-bonus.png",
+				"codes": "technology, progressive-inserter-capacity-bonus_stage2"
+			},
+			{
+				"name": "progressive-inserter-capacity-bonus stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-inserter-capacity-bonus.png",
+				"codes": "technology, progressive-inserter-capacity-bonus_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-laser-shooting-speed",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-laser-shooting-speed stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-laser-shooting-speed.png",
+				"codes": "technology, progressive-laser-shooting-speed, progressive-laser-shooting-speed_stage1"
+			},
+			{
+				"name": "progressive-laser-shooting-speed stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-laser-shooting-speed.png",
+				"codes": "technology, progressive-laser-shooting-speed_stage2"
+			},
+			{
+				"name": "progressive-laser-shooting-speed stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-laser-shooting-speed.png",
+				"codes": "technology, progressive-laser-shooting-speed_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-laser-weapons-damage",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-laser-weapons-damage stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-laser-weapons-damage.png",
+				"codes": "technology, progressive-laser-weapons-damage, progressive-laser-weapons-damage_stage1"
+			},
+			{
+				"name": "progressive-laser-weapons-damage stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-laser-weapons-damage.png",
+				"codes": "technology, progressive-laser-weapons-damage_stage2"
+			},
+			{
+				"name": "progressive-laser-weapons-damage stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-laser-weapons-damage.png",
+				"codes": "technology, progressive-laser-weapons-damage_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-logistics",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-logistics stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-logistics.png",
+				"codes": "technology, progressive-logistics, progressive-logistics_stage1"
+			},
+			{
+				"name": "progressive-logistics stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-logistics.png",
+				"codes": "technology, progressive-logistics_stage2"
+			},
+			{
+				"name": "progressive-logistics stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-logistics.png",
+				"codes": "technology, progressive-logistics_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-military",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-military stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-military.png",
+				"codes": "technology, progressive-military, progressive-military_stage1"
+			},
+			{
+				"name": "progressive-military stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-military.png",
+				"codes": "technology, progressive-military_stage2"
+			},
+			{
+				"name": "progressive-military stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-military.png",
+				"codes": "technology, progressive-military_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-mining-productivity",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-mining-productivity stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-mining-productivity.png",
+				"codes": "technology, progressive-mining-productivity, progressive-mining-productivity_stage1"
+			},
+			{
+				"name": "progressive-mining-productivity stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-mining-productivity.png",
+				"codes": "technology, progressive-mining-productivity_stage2"
+			},
+			{
+				"name": "progressive-mining-productivity stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-mining-productivity.png",
+				"codes": "technology, progressive-mining-productivity_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-personal-battery",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-personal-battery stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-personal-battery.png",
+				"codes": "technology, progressive-personal-battery, progressive-personal-battery_stage1"
+			},
+			{
+				"name": "progressive-personal-battery stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-personal-battery.png",
+				"codes": "technology, progressive-personal-battery_stage2"
+			},
+			{
+				"name": "progressive-personal-battery stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-personal-battery.png",
+				"codes": "technology, progressive-personal-battery_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-personal-roboport-equipment",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-personal-roboport-equipment stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-personal-roboport-equipment.png",
+				"codes": "technology, progressive-personal-roboport-equipment, progressive-personal-roboport-equipment_stage1"
+			},
+			{
+				"name": "progressive-personal-roboport-equipment stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-personal-roboport-equipment.png",
+				"codes": "technology, progressive-personal-roboport-equipment_stage2"
+			},
+			{
+				"name": "progressive-personal-roboport-equipment stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-personal-roboport-equipment.png",
+				"codes": "technology, progressive-personal-roboport-equipment_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-physical-projectile-damage",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-physical-projectile-damage stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-physical-projectile-damage.png",
+				"codes": "technology, progressive-physical-projectile-damage, progressive-physical-projectile-damage_stage1"
+			},
+			{
+				"name": "progressive-physical-projectile-damage stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-physical-projectile-damage.png",
+				"codes": "technology, progressive-physical-projectile-damage_stage2"
+			},
+			{
+				"name": "progressive-physical-projectile-damage stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-physical-projectile-damage.png",
+				"codes": "technology, progressive-physical-projectile-damage_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-processing",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-processing stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-processing.png",
+				"codes": "technology, progressive-processing, progressive-processing_stage1"
+			},
+			{
+				"name": "progressive-processing stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-processing.png",
+				"codes": "technology, progressive-processing_stage2"
+			},
+			{
+				"name": "progressive-processing stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-processing.png",
+				"codes": "technology, progressive-processing_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-productivity-module",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-productivity-module stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-productivity-module.png",
+				"codes": "technology, progressive-productivity-module, progressive-productivity-module_stage1"
+			},
+			{
+				"name": "progressive-productivity-module stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-productivity-module.png",
+				"codes": "technology, progressive-productivity-module_stage2"
+			},
+			{
+				"name": "progressive-productivity-module stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-productivity-module.png",
+				"codes": "technology, progressive-productivity-module_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-refined-flammables",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-refined-flammables stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-refined-flammables.png",
+				"codes": "technology, progressive-refined-flammables, progressive-refined-flammables_stage1"
+			},
+			{
+				"name": "progressive-refined-flammables stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-refined-flammables.png",
+				"codes": "technology, progressive-refined-flammables_stage2"
+			},
+			{
+				"name": "progressive-refined-flammables stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-refined-flammables.png",
+				"codes": "technology, progressive-refined-flammables_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-research-speed",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-research-speed stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-research-speed.png",
+				"codes": "technology, progressive-research-speed, progressive-research-speed_stage1"
+			},
+			{
+				"name": "progressive-research-speed stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-research-speed.png",
+				"codes": "technology, progressive-research-speed_stage2"
+			},
+			{
+				"name": "progressive-research-speed stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-research-speed.png",
+				"codes": "technology, progressive-research-speed_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-rocketry",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-rocketry stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-rocketry.png",
+				"codes": "technology, progressive-rocketry, progressive-rocketry_stage1"
+			},
+			{
+				"name": "progressive-rocketry stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-rocketry.png",
+				"codes": "technology, progressive-rocketry_stage2"
+			},
+			{
+				"name": "progressive-rocketry stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-rocketry.png",
+				"codes": "technology, progressive-rocketry_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-science-pack",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-science-pack stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-science-pack.png",
+				"codes": "technology, progressive-science-pack, progressive-science-pack_stage1"
+			},
+			{
+				"name": "progressive-science-pack stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-science-pack.png",
+				"codes": "progressive-science-pack_stage2"
+			},
+			{
+				"name": "progressive-science-pack stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-science-pack.png",
+				"codes": "progressive-science-pack_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-speed-module",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-speed-module stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-speed-module.png",
+				"codes": "technology, progressive-speed-module, progressive-speed-module_stage1"
+			},
+			{
+				"name": "progressive-speed-module stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-speed-module.png",
+				"codes": "technology, progressive-speed-module_stage2"
+			},
+			{
+				"name": "progressive-speed-module stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-speed-module.png",
+				"codes": "technology, progressive-speed-module_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-stronger-explosives",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-stronger-explosives stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-stronger-explosives.png",
+				"codes": "technology, progressive-stronger-explosives, progressive-stronger-explosives_stage1"
+			},
+			{
+				"name": "progressive-stronger-explosives stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-stronger-explosives.png",
+				"codes": "technology, progressive-stronger-explosives_stage2"
+			},
+			{
+				"name": "progressive-stronger-explosives stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-stronger-explosives.png",
+				"codes": "technology, progressive-stronger-explosives_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-train-network",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-train-network stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-train-network.png",
+				"codes": "technology, progressive-train-network, progressive-train-network_stage1"
+			},
+			{
+				"name": "progressive-train-network stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-train-network.png",
+				"codes": "technology, progressive-train-network_stage2"
+			},
+			{
+				"name": "progressive-train-network stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-train-network.png",
+				"codes": "technology, progressive-train-network_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-turret",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-turret stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-turret.png",
+				"codes": "technology, progressive-turret, progressive-turret_stage1"
+			},
+			{
+				"name": "progressive-turret stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-turret.png",
+				"codes": "technology, progressive-turret_stage2"
+			},
+			{
+				"name": "progressive-turret stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-turret.png",
+				"codes": "technology, progressive-turret_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-vehicle",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-vehicle stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-vehicle.png",
+				"codes": "technology, progressive-vehicle, progressive-vehicle_stage1"
+			},
+			{
+				"name": "progressive-vehicle stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-vehicle.png",
+				"codes": "technology, progressive-vehicle_stage2"
+			},
+			{
+				"name": "progressive-vehicle stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-vehicle.png",
+				"codes": "technology, progressive-vehicle_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-wall",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-wall stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-wall.png",
+				"codes": "technology, progressive-wall, progressive-wall_stage1"
+			},
+			{
+				"name": "progressive-wall stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-wall.png",
+				"codes": "technology, progressive-wall_stage2"
+			},
+			{
+				"name": "progressive-wall stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-wall.png",
+				"codes": "technology, progressive-wall_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-weapon-shooting-speed",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-weapon-shooting-speed stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-weapon-shooting-speed.png",
+				"codes": "technology, progressive-weapon-shooting-speed, progressive-weapon-shooting-speed_stage1"
+			},
+			{
+				"name": "progressive-weapon-shooting-speed stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-weapon-shooting-speed.png",
+				"codes": "technology, progressive-weapon-shooting-speed_stage2"
+			},
+			{
+				"name": "progressive-weapon-shooting-speed stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-weapon-shooting-speed.png",
+				"codes": "technology, progressive-weapon-shooting-speed_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-worker-robots-speed",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-worker-robots-speed stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-worker-robots-speed.png",
+				"codes": "technology, progressive-worker-robots-speed, progressive-worker-robots-speed_stage1"
+			},
+			{
+				"name": "progressive-worker-robots-speed stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-worker-robots-speed.png",
+				"codes": "technology, progressive-worker-robots-speed_stage2"
+			},
+			{
+				"name": "progressive-worker-robots-speed stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-worker-robots-speed.png",
+				"codes": "technology, progressive-worker-robots-speed_stage3"
+			}
+		]
+	},
+	{
+		"name": "progressive-worker-robots-storage",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": true,
+		"initial_stage_idx": 0,
+		"stages": [
+			{
+				"name": "progressive-worker-robots-storage stage1",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-worker-robots-storage.png",
+				"codes": "technology, progressive-worker-robots-storage, progressive-worker-robots-storage_stage1"
+			},
+			{
+				"name": "progressive-worker-robots-storage stage2",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-worker-robots-storage.png",
+				"codes": "technology, progressive-worker-robots-storage_stage2"
+			},
+			{
+				"name": "progressive-worker-robots-storage stage3",
+				"inherit_codes": true,
+				"img": "/images/items/progressive-worker-robots-storage.png",
+				"codes": "technology, progressive-worker-robots-storage_stage3"
+			}
+		]
+	},
+	{
+		"name": "Radar",
+		"type": "toggle",
+		"img": "images/items/radar.png",
+		"codes": "technology, radar"
+	},
+	{
+		"name": "Railway",
+		"type": "toggle",
+		"img": "images/items/railway.png",
+		"codes": "technology, railway"
+	},
+	{
+		"name": "Refined Flammables 1",
+		"type": "toggle",
+		"img": "images/items/refined-flammables-1.png",
+		"codes": "technology, refined-flammables-1"
+	},
+	{
+		"name": "Refined Flammables 2",
+		"type": "toggle",
+		"img": "images/items/refined-flammables-2.png",
+		"codes": "technology, refined-flammables-2"
+	},
+	{
+		"name": "Refined Flammables 3",
+		"type": "toggle",
+		"img": "images/items/refined-flammables-3.png",
+		"codes": "technology, refined-flammables-3"
+	},
+	{
+		"name": "Refined Flammables 4",
+		"type": "toggle",
+		"img": "images/items/refined-flammables-4.png",
+		"codes": "technology, refined-flammables-4"
+	},
+	{
+		"name": "Refined Flammables 5",
+		"type": "toggle",
+		"img": "images/items/refined-flammables-5.png",
+		"codes": "technology, refined-flammables-5"
+	},
+	{
+		"name": "Refined Flammables 6",
+		"type": "toggle",
+		"img": "images/items/refined-flammables-6.png",
+		"codes": "technology, refined-flammables-6"
+	},
+	{
+		"name": "Repair Pack",
+		"type": "toggle",
+		"img": "images/items/repair-pack.png",
+		"codes": "technology, repair-pack"
+	},
+	{
+		"name": "Lab Research Speed 1",
+		"type": "toggle",
+		"img": "images/items/research-speed-1.png",
+		"codes": "technology, research-speed-1"
+	},
+	{
+		"name": "Lab Research Speed 2",
+		"type": "toggle",
+		"img": "images/items/research-speed-2.png",
+		"codes": "technology, research-speed-2"
+	},
+	{
+		"name": "Lab Research Speed 3",
+		"type": "toggle",
+		"img": "images/items/research-speed-3.png",
+		"codes": "technology, research-speed-3"
+	},
+	{
+		"name": "Lab Research Speed 4",
+		"type": "toggle",
+		"img": "images/items/research-speed-4.png",
+		"codes": "technology, research-speed-4"
+	},
+	{
+		"name": "Lab Research Speed 5",
+		"type": "toggle",
+		"img": "images/items/research-speed-5.png",
+		"codes": "technology, research-speed-5"
+	},
+	{
+		"name": "Lab Research Speed 6",
+		"type": "toggle",
+		"img": "images/items/research-speed-6.png",
+		"codes": "technology, research-speed-6"
+	},
+	{
+		"name": "Robotics",
+		"type": "toggle",
+		"img": "images/items/robotics.png",
+		"codes": "technology, robotics"
+	},
+	{
+		"name": "Rocket Fuel",
+		"type": "toggle",
+		"img": "images/items/rocket-fuel.png",
+		"codes": "technology, rocket-fuel"
+	},
+	{
+		"name": "Rocket Silo",
+		"type": "toggle",
+		"img": "images/items/rocket-silo.png",
+		"codes": "technology, rocket-silo"
+	},
+	{
+		"name": "Rocketry",
+		"type": "toggle",
+		"img": "images/items/rocketry.png",
+		"codes": "technology, rocketry"
+	},
+	{
+		"name": "Solar Energy",
+		"type": "toggle",
+		"img": "images/items/solar-energy.png",
+		"codes": "technology, solar-energy"
+	},
+	{
+		"name": "Portable Solar Panel",
+		"type": "toggle",
+		"img": "images/items/solar-panel-equipment.png",
+		"codes": "technology, solar-panel-equipment"
+	},
+	{
+		"name": "Space Science Pack",
+		"type": "toggle",
+		"img": "images/items/space-science-pack.png",
+		"codes": "technology, space-science-pack"
+	},
+	{
+		"name": "Speed Module",
+		"type": "toggle",
+		"img": "images/items/speed-module.png",
+		"codes": "technology, speed-module"
+	},
+	{
+		"name": "Speed Module 2",
+		"type": "toggle",
+		"img": "images/items/speed-module-2.png",
+		"codes": "technology, speed-module-2"
+	},
+	{
+		"name": "Speed Module 3",
+		"type": "toggle",
+		"img": "images/items/speed-module-3.png",
+		"codes": "technology, speed-module-3"
+	},
+	{
+		"name": "Spidertron",
+		"type": "toggle",
+		"img": "images/items/spidertron.png",
+		"codes": "technology, spidertron"
+	},
+	{
+		"name": "steam-power",
+		"type": "toggle",
+		"img": "images/items/steam-power.png",
+		"codes": "technology, steam-power"
+	},
+	{
+		"name": "Steel Axe",
+		"type": "toggle",
+		"img": "images/items/steel-axe.png",
+		"codes": "technology, steel-axe"
+	},
+	{
+		"name": "Steel Processing",
+		"type": "toggle",
+		"img": "images/items/steel-processing.png",
+		"codes": "technology, steel-processing"
+	},
+	{
+		"name": "Stone Wall",
+		"type": "toggle",
+		"img": "images/items/stone-wall.png",
+		"codes": "technology, stone-wall"
+	},
+	{
+		"name": "Stronger Explosives 1",
+		"type": "toggle",
+		"img": "images/items/stronger-explosives-1.png",
+		"codes": "technology, stronger-explosives-1"
+	},
+	{
+		"name": "Stronger Explosives 2",
+		"type": "toggle",
+		"img": "images/items/stronger-explosives-2.png",
+		"codes": "technology, stronger-explosives-2"
+	},
+	{
+		"name": "Stronger Explosives 3",
+		"type": "toggle",
+		"img": "images/items/stronger-explosives-3.png",
+		"codes": "technology, stronger-explosives-3"
+	},
+	{
+		"name": "Stronger Explosives 4",
+		"type": "toggle",
+		"img": "images/items/stronger-explosives-4.png",
+		"codes": "technology, stronger-explosives-4"
+	},
+	{
+		"name": "Stronger Explosives 5",
+		"type": "toggle",
+		"img": "images/items/stronger-explosives-5.png",
+		"codes": "technology, stronger-explosives-5"
+	},
+	{
+		"name": "Stronger Explosives 6",
+		"type": "toggle",
+		"img": "images/items/stronger-explosives-6.png",
+		"codes": "technology, stronger-explosives-6"
+	},
+	{
+		"name": "Sulfur Processing",
+		"type": "toggle",
+		"img": "images/items/sulfur-processing.png",
+		"codes": "technology, sulfur-processing"
+	},
+	{
+		"name": "Tank",
+		"type": "toggle",
+		"img": "images/items/tank.png",
+		"codes": "technology, tank"
+	},
+	{
+		"name": "Toolbelt",
+		"type": "toggle",
+		"img": "images/items/toolbelt.png",
+		"codes": "technology, toolbelt"
+	},
+	{
+		"name": "update",
+		"type": "toggle",
+		"img": "images/items/update.png",
+		"codes": "technology, update"
+	},
+	{
+		"name": "Uranium Ammo",
+		"type": "toggle",
+		"img": "images/items/uranium-ammo.png",
+		"codes": "technology, uranium-ammo"
+	},
+	{
+		"name": "Uranium Mining",
+		"type": "toggle",
+		"img": "images/items/uranium-mining.png",
+		"codes": "technology, uranium-mining"
+	},
+	{
+		"name": "Uranium Processing",
+		"type": "toggle",
+		"img": "images/items/uranium-processing.png",
+		"codes": "technology, uranium-processing"
+	},
+	{
+		"name": "Utility Science Pack",
+		"type": "toggle",
+		"img": "images/items/utility-science-pack.png",
+		"codes": "technology, utility-science-pack"
+	},
+	{
+		"name": "Weapon Shooting Speed 1",
+		"type": "toggle",
+		"img": "images/items/weapon-shooting-speed-1.png",
+		"codes": "technology, weapon-shooting-speed-1"
+	},
+	{
+		"name": "Weapon Shooting Speed 2",
+		"type": "toggle",
+		"img": "images/items/weapon-shooting-speed-2.png",
+		"codes": "technology, weapon-shooting-speed-2"
+	},
+	{
+		"name": "Weapon Shooting Speed 3",
+		"type": "toggle",
+		"img": "images/items/weapon-shooting-speed-3.png",
+		"codes": "technology, weapon-shooting-speed-3"
+	},
+	{
+		"name": "Weapon Shooting Speed 4",
+		"type": "toggle",
+		"img": "images/items/weapon-shooting-speed-4.png",
+		"codes": "technology, weapon-shooting-speed-4"
+	},
+	{
+		"name": "Weapon Shooting Speed 5",
+		"type": "toggle",
+		"img": "images/items/weapon-shooting-speed-5.png",
+		"codes": "technology, weapon-shooting-speed-5"
+	},
+	{
+		"name": "Weapon Shooting Speed 6",
+		"type": "toggle",
+		"img": "images/items/weapon-shooting-speed-6.png",
+		"codes": "technology, weapon-shooting-speed-6"
+	},
+	{
+		"name": "Worker Robot Speed 1",
+		"type": "toggle",
+		"img": "images/items/worker-robots-speed-1.png",
+		"codes": "technology, worker-robots-speed-1"
+	},
+	{
+		"name": "Worker Robot Speed 2",
+		"type": "toggle",
+		"img": "images/items/worker-robots-speed-2.png",
+		"codes": "technology, worker-robots-speed-2"
+	},
+	{
+		"name": "Worker Robot Speed 3",
+		"type": "toggle",
+		"img": "images/items/worker-robots-speed-3.png",
+		"codes": "technology, worker-robots-speed-3"
+	},
+	{
+		"name": "Worker Robot Speed 4",
+		"type": "toggle",
+		"img": "images/items/worker-robots-speed-4.png",
+		"codes": "technology, worker-robots-speed-4"
+	},
+	{
+		"name": "Worker Robot Speed 5",
+		"type": "toggle",
+		"img": "images/items/worker-robots-speed-5.png",
+		"codes": "technology, worker-robots-speed-5"
+	},
+	{
+		"name": "Worker Robot Cargo Size 1",
+		"type": "toggle",
+		"img": "images/items/worker-robots-storage-1.png",
+		"codes": "technology, worker-robots-storage-1"
+	},
+	{
+		"name": "Worker Robot Cargo Size 2",
+		"type": "toggle",
+		"img": "images/items/worker-robots-storage-2.png",
+		"codes": "technology, worker-robots-storage-2"
+	},
+	{
+		"name": "Worker Robot Cargo Size 3",
+		"type": "toggle",
+		"img": "images/items/worker-robots-storage-3.png",
+		"codes": "technology, worker-robots-storage-3"
+	}
+]
